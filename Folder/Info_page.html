@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Anupam Srivastava</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background: #f4f4f4;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            padding: 40px 20px;
+            transition: background 0.3s, color 0.3s;
+        }
+
+        .container {
+            max-width: 600px;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            animation: fadeIn 1s ease;
+        }
+
+        .title {
+            font-size: 32px;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        .subtitle {
+            text-align: center;
+            font-size: 16px;
+            margin-bottom: 20px;
+            color: #555;
+        }
+
+        h2 {
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-bottom: 10px;
+        }
+
+        .profile-img {
+            width: 140px;
+            height: 140px;
+            display: block;
+            margin: 20px auto;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #aaa;
+        }
+
+        .btn {
+            display: block;
+            margin: 20px auto 0;
+            padding: 12px 25px;
+            background: #333;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #555;
+        }
+
+        /* Dark Mode */
+        body.dark {
+            background: #121212;
+            color: #eee;
+        }
+
+        body.dark .container {
+            background: #1e1e1e;
+        }
+
+        body.dark a {
+            color: #9ad0ff;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="" alt="Profile Photo" class="profile-img">
+
+        <h1 class="title">Anupam Srivastava</h1>
+        <p class="subtitle">Aspiring Software Engineer | AI & ML Enthusiast | iOS Developer</p>
+
+        <hr style="margin: 15px 0;">
+
+        <h2>About Me</h2>
+        <p>
+            I am a student at VIT Bhopal, specializing in AI & ML. 
+            Passionate about building impactful software systems, and scalable applications.
+        </p>
+
+        <h2>Skills</h2>
+        <ul>
+            <li>Python, Java, C++, Swift, JavaScript, MySQL</li>
+            <li>Flutter, Spring Boot, Angular, </li>
+            <li>NLP, Deep Learning, Model Deployment</li>
+        </ul>
+
+        <h2>Projects</h2>
+        <ul>
+            <li>Workout Tracker App (Flutter + Hive + BLoC)</li>
+            <li>Automatic Photo Enhancer (ML + DL)</li>
+            <li>SocioBuddy – Social Media iOS App</li>
+            <li>Multiple ML Case Studies & Data Pipelines</li>
+        </ul>
+
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:anupamsri113@gmail.com">anupamsri113@gmail.com</a></p>
+        <p>LinkedIn: <a href="#" target="_blank">Your LinkedIn Link</a></p>
+
+        <button class="btn" onclick="toggleTheme()">Toggle Dark Mode</button>
+    </div>
+
+    <script>
+        function toggleTheme() {
+            document.body.classList.toggle("dark");
+        }
+    </script>
+
+</body>
+</html>
